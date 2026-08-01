@@ -23,7 +23,9 @@ One of the notable aspects of this project is its simplicity and modular design.
 The project also highlights the importance of Natural Language Processing in modern Artificial Intelligence applications. Chatbots are increasingly being used in customer support, virtual assistance, healthcare, education, banking, and e-commerce to provide instant responses and improve user experience. Through the implementation of fundamental NLP concepts, this chatbot demonstrates how computational techniques can bridge the gap between human language and machine understanding. Overall, this project successfully showcases the practical application of Python and Natural Language Processing in building an interactive conversational system. It combines text preprocessing, keyword-based intent recognition, and rule-based response generation to create a functional chatbot capable of handling basic conversations. The project serves as an excellent introduction to conversational AI while providing a strong foundation for developing more sophisticated intelligent chatbot systems in the future.
 
 # Files
+[AI_Chatbot_NLP.py.py](https://github.com/user-attachments/files/30616008/AI_Chatbot_NLP.py.py)
 [AI_Chatbot out put.py](https://github.com/user-attachments/files/29942809/AI_Chatbot.out.put.py)
+
 
 
 
